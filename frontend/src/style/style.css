@@ -1,0 +1,166 @@
+/* ------------------ GLOBAL THEME ------------------ */
+:root {
+  --primary: #ffffff;
+  --primary-dark: #373a8a;
+  --bg1: #2a4781;
+  --bg2: #ffffff;
+}
+
+body {
+  margin: 0;
+  padding: 0;
+  font-family: "Poppins", sans-serif;
+  background: var(--bg1);
+  background: linear-gradient(135deg, var(--bg1), var(--bg2));
+  overflow-x: hidden;
+}
+
+/* ------------------ LOGIN PAGE ------------------ */
+
+.login-page {
+  height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.login-card {
+  width: 420px;
+  padding: 40px;
+  border-radius: 18px !important;
+
+  /* glass effect */
+  background: rgba(255, 255, 255, 0.2) !important;
+  backdrop-filter: blur(14px);
+
+  /* shadow */
+  box-shadow: 0 10px 35px rgba(0, 0, 0, 0.25);
+
+  /* animation */
+  animation: scaleIn 0.4s ease-out;
+  transform-origin: center;
+}
+
+.login-title {
+  text-align: center;
+  font-weight: 700 !important;
+  color: white !important;
+  margin-bottom: 10px !important;
+  letter-spacing: 0.6px;
+}
+
+.error-text {
+  color: #ff4d4d;
+  margin-top: 4px;
+  font-size: 14px;
+}
+
+/* ------------------ INPUT STYLING ------------------ */
+
+.MuiOutlinedInput-root {
+  background: rgba(255, 255, 255, 0.25);
+  border-radius: 8px !important;
+}
+
+.MuiOutlinedInput-notchedOutline {
+  border-color: rgba(255, 255, 255, 0.5) !important;
+}
+
+.MuiOutlinedInput-root:hover .MuiOutlinedInput-notchedOutline {
+  border-color: white !important;
+}
+
+.MuiOutlinedInput-root.Mui-focused .MuiOutlinedInput-notchedOutline {
+  border-color: var(--primary) !important;
+  border-width: 2px;
+}
+
+.MuiInputLabel-root {
+  color: rgba(255, 255, 255, 0.8) !important;
+}
+
+.MuiInputLabel-root.Mui-focused {
+  color: white !important;
+}
+
+/* ------------------ LOGIN BUTTON ------------------ */
+
+.login-btn {
+  margin-top: 20px !important;
+  padding: 12px !important;
+  font-size: 20px !important;
+  border-radius: 10px !important;
+  text-transform: none !important;
+  transition: 0.25s ease-in-out !important;
+  box-shadow: 0 4px 12px rgba(26, 115, 232, 0.4) !important;
+  background-color: #4a4d9f !important;
+  font-weight: bolder !important;
+}
+
+.login-btn:hover {
+  background: var(--primary-dark) !important;
+  transform: translateY(-2px);
+  box-shadow: 0 6px 20px rgba(26, 115, 232, 0.6) !important;
+}
+
+/* ------------------ CARD ANIMATION ------------------ */
+
+@keyframes scaleIn {
+  0% {
+    opacity: 0;
+    transform: scale(0.9) translateY(20px);
+  }
+  100% {
+    opacity: 1;
+    transform: scale(1) translateY(0);
+  }
+}
+
+.profileText {
+  color: black;
+}
+
+.profileText,
+.profileText .arrowIcon {
+  color: black;
+}
+
+
+/* Welcome Back text */
+.login-title {
+  color: rgb(34, 33, 37) !important;
+}
+
+/* TextField label black */
+.login-field label {
+  color: rgb(34, 33, 37) !important;
+}
+
+/* Input text black */
+.login-field input {
+  color: rgb(34, 33, 37) !important;
+}
+
+/* Border normal */
+.login-field .MuiOutlinedInput-root fieldset {
+  border-color: rgb(34, 33, 37) !important;
+}
+
+/* ✅ remove hover border change */
+.login-field .MuiOutlinedInput-root:hover fieldset {
+  border-color: rgb(34, 33, 37) !important;
+}
+
+/* Label focus black */
+.login-field label.Mui-focused {
+  color: rgb(34, 33, 37) !important;
+}
+
+/* Focus border black */
+.login-field .MuiOutlinedInput-root.Mui-focused fieldset {
+  border-color: rgb(34, 33, 37) !important;
+}
+
+.logout-btn-sidebar{
+  margin-top: 40rem !important;
+}
