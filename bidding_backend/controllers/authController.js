@@ -1,8 +1,8 @@
 // controllers/authController.js
-const User = require('/Users/Inventco/Desktop/projects/bidingapp/bidding_backend/models/User');
 const bcrypt = require('bcryptjs');
 const jwt = require('jsonwebtoken');
 const { validationResult } = require("express-validator");
+const User = require('../models/User');
 
 exports.registerInitialSuperAdmin = async (req, res) => {
   try {
